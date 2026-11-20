@@ -1,32 +1,230 @@
-<h1 align="center">Hi 👋, I'm Chamika Dilshan Beligala</h1>
-<br/>
-<h3 align="center">A passionate Software Engineer from Sri Lanka</h3>
-<br/>
+<div align="center">
 
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/730703/screenshots/6581243/avento.gif">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=dilshanbeligala&label=Profile%20views&color=0e75b6&style=flat" alt="dilshanbeligala" /> </p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0f172a,75:155e75,100:22d3ee&height=245&section=header&text=DILSHAN%20BELIGALA&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=37&desc=ENGINEERING%20INTELLIGENT%20DIGITAL%20EXPERIENCES&descAlignY=59&descSize=16" alt="Dilshan Beligala animated header" />
 
-- 📫 How to reach me **beligaladilshan@gmail.com**
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&width=760&height=65&lines=Software+Engineer+%7C+3%2B+Years+of+Experience;Full-Stack+%2B+Cross-Platform+Mobile+Development;Exploring+AI-Assisted+Software+Engineering;Building+Reliable%2C+Scalable+Digital+Products" alt="Animated introduction" />
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/dilshan beligala" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="dilshan beligala" height="30" width="40" /></a>
-<a href="https://fb.com/dilshan beligala (bella)" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="dilshan beligala (bella)" height="30" width="40" /></a>
-<a href="https://instagram.com/_bella.98__" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_bella.98__" height="30" width="40" /></a>
-</p>
+<br />
 
-<br/>
-<br/>
-<br/>
+<a href="https://github.com/dilshanbeligala"><img src="https://img.shields.io/badge/GitHub-dilshanbeligala-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/dilshanbeligala/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:beligaladilshan@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_Touch-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
-<br/>
+<br /><br />
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=dilshanbeligala&show_icons=true&locale=en&layout=compact" alt="dilshanbeligala" /></p>
-<br/>
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=dilshanbeligala&show_icons=true&locale=en" alt="dilshanbeligala" /></p>
-<br/>
+<img src="https://komarev.com/ghpvc/?username=dilshanbeligala&label=PROFILE%20VIEWS&color=0891b2&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/dilshanbeligala?style=for-the-badge&label=FOLLOWERS&color=7c3aed&labelColor=0f172a" alt="GitHub followers" />
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=dilshanbeligala&" alt="dilshanbeligala" /></p>
+</div>
+
+---
+
+## `01 // INITIALIZE PROFILE`
+
+```yaml
+identity:
+  name: Dilshan Beligala
+  role: Software Engineer
+  experience: 3+ years
+  location: Sri Lanka
+  tagline: Engineering Intelligent Digital Experiences
+
+engineering:
+  - Cross-platform mobile development
+  - Full-stack web applications
+  - API integration and connected systems
+  - Clean architecture and maintainable code
+  - AI-assisted engineering workflows
+
+mindset: "Think clearly. Build carefully. Improve continuously."
+```
+
+## `02 // ABOUT ME`
+
+I'm a **Software Engineer based in Sri Lanka** with **3+ years of experience** developing digital products across mobile and full-stack applications.
+
+I work with **Flutter, Dart, React, Next.js, Node.js, Firebase, and REST APIs** to build intuitive interfaces and reliable application experiences. I also explore how **AI-assisted development tools** can accelerate research, planning, implementation, debugging, and testing while keeping engineering judgment and validation at the center.
+
+- **Building:** maintainable mobile and full-stack software
+- **Exploring:** AI-assisted development, engineering automation, and modern workflows
+- **Prioritizing:** performance, security, testability, and clean architecture
+- **Believing:** good software solves real problems, not just technical challenges
+
+> **Engineering philosophy:** Intelligent tools amplify strong engineering fundamentals; they do not replace them.
+
+## `03 // TECHNOLOGY UNIVERSE`
+
+<div align="center">
+
+**Mobile engineering**
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase&theme=dark" alt="Flutter Dart Firebase" />
+
+<br /><br />
+
+**Full-stack engineering**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,js,ts&theme=dark" alt="React Next.js Node.js JavaScript TypeScript" />
+
+<br /><br />
+
+**Developer tooling**
+
+<img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="Git and GitHub" />
+
+<br /><br />
+
+<img src="https://img.shields.io/badge/REST_APIs-Integration-0891B2?style=for-the-badge&logo=postman&logoColor=white" alt="REST APIs" />
+
+</div>
+
+## `04 // AI-ASSISTED ENGINEERING`
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1100&color=A78BFA&center=true&vCenter=true&width=740&height=55&lines=AI+Accelerates.+Engineers+Validate.;Human+Judgment+%2B+Intelligent+Tools;From+Idea+to+Reliable+Implementation" alt="AI engineering animation" />
+
+<br />
+
+<img src="https://img.shields.io/badge/Cursor-AI_Editor-111827?style=for-the-badge" alt="Cursor" />
+<img src="https://img.shields.io/badge/Claude_Code-Coding_Agent-D97757?style=for-the-badge" alt="Claude Code" />
+<img src="https://img.shields.io/badge/GitHub_Copilot-AI_Assistant-7C3AED?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+<img src="https://img.shields.io/badge/Kiro-AI_Development-0891B2?style=for-the-badge" alt="Kiro" />
+
+</div>
+
+| Engineering stage | How I approach AI assistance |
+|:--|:--|
+| Discovery and design | Clarify requirements, compare approaches, and explore tradeoffs |
+| Implementation | Accelerate development with project-aware assistance |
+| Debugging | Investigate root causes and validate fixes |
+| Refactoring | Improve structure, readability, and maintainability |
+| Testing | Support unit, widget, integration, and regression testing |
+| Review | Inspect generated changes for correctness, security, and quality |
+
+**My approach:** Use AI to move faster, then use engineering discipline to ensure the result is worth shipping.
+
+## `05 // WHAT I ENGINEER`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📱 Cross-Platform Mobile
+
+Responsive Android and iOS applications, connected services, maintainable architecture, and polished user experiences.
+
+**Flutter · Dart · Firebase · REST APIs**
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 Full-Stack Applications
+
+Modern interfaces and backend integrations designed around usability, reliability, and long-term evolution.
+
+**React · Next.js · Node.js · JavaScript · TypeScript**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 AI-Assisted Workflows
+
+Practical AI-supported planning, development, troubleshooting, testing, and engineering documentation.
+
+**Cursor · Claude Code · GitHub Copilot · Kiro**
+
+</td>
+<td width="50%" valign="top">
+
+### 🛠️ Engineering Quality
+
+Thoughtful debugging, API integration, performance improvement, secure design, and codebase modernization.
+
+**Architecture · Testing · Maintainability · Reliability**
+
+</td>
+</tr>
+</table>
+
+## `06 // GITHUB TELEMETRY`
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=dilshanbeligala&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=A78BFA&text_color=CBD5E1" width="49%" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dilshanbeligala&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=CBD5E1&langs_count=8" width="49%" alt="Top languages" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=dilshanbeligala&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE" width="76%" alt="GitHub streak" />
+
+</div>
+
+## `07 // CONTRIBUTION SIGNAL`
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dilshanbeligala&bg_color=0d1117&color=22d3ee&line=0891b2&point=a78bfa&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+
+### 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dilshanbeligala/dilshanbeligala/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dilshanbeligala/dilshanbeligala/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/dilshanbeligala/dilshanbeligala/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
+</div>
+
+## `08 // ENGINEERING PRINCIPLES`
+
+```text
+┌────────────────────────────────────────────────────────┐
+│  ENGINEERING INTELLIGENT DIGITAL EXPERIENCES          │
+├────────────────────────────────────────────────────────┤
+│                                                        │
+│  01  Understand the problem                            │
+│  02  Design for maintainability                        │
+│  03  Build with clear architecture                     │
+│  04  Validate through testing                          │
+│  05  Improve performance and security                  │
+│  06  Automate responsibly                              │
+│  07  Keep learning                                     │
+│                                                        │
+│  STATUS: ALWAYS EVOLVING                               │
+└────────────────────────────────────────────────────────┘
+```
+
+<div align="center">
+
+### `THINK → DESIGN → BUILD → TEST → EVOLVE`
+
+**Clean Code** · **Pragmatic Architecture** · **Secure Engineering** · **Continuous Learning**
+
+</div>
+
+## `09 // ESTABLISH CONNECTION`
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=720&height=60&lines=Let's+Build+Something+Meaningful;Open+to+Engineering+Conversations;Keep+Learning.+Keep+Building." alt="Let's connect animation" />
+
+<br />
+
+I'm interested in thoughtful software engineering, emerging development workflows, and exchanging ideas with other builders.
+
+<br /><br />
+
+<a href="https://www.linkedin.com/in/dilshanbeligala/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+<a href="mailto:beligaladilshan@gmail.com"><img src="https://img.shields.io/badge/SEND_AN_EMAIL-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
+<a href="https://github.com/dilshanbeligala"><img src="https://img.shields.io/badge/EXPLORE_MY_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub" /></a>
+
+<br /><br />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:0e7490,100:020617&height=120&section=footer" alt="Footer wave" />
+
+<sub>© Dilshan Beligala · Software Engineer · Sri Lanka</sub>
+
+</div>
